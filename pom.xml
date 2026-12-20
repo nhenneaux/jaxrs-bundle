@@ -30,7 +30,7 @@
 
         <jersey.version>4.0.3</jersey.version>
         <jetty.version>12.1.16</jetty.version>
-        <jakarta.xml.version>4.0.9</jakarta.xml.version>
+        <jakarta.xml.version>4.0.10</jakarta.xml.version>
         <weld-se-core.version>6.0.4.Final</weld-se-core.version>
         <jersey-httpclient-connector.version>1.2.1</jersey-httpclient-connector.version>
     </properties>
